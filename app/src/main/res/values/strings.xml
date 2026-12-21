@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TermVault</string>
+    <string name="nav_hosts">Hosts</string>
+    <string name="nav_keychain">Keychain</string>
+    <string name="nav_port_forwarding">Tunnels</string>
+    <string name="nav_snippets">Snippets</string>
+    <string name="nav_sftp">SFTP</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="vault_locked_title">Vault Locked</string>
+    <string name="vault_locked_subtitle">Authenticate to unlock your encrypted SSH keys, hosts, and credentials.</string>
+    <string name="vault_unlock_button">Unlock Vault</string>
+    <string name="vault_unlock_biometric">Unlock with Biometrics</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_import">Import</string>
+    <string name="action_export">Export</string>
+    <string name="gplv3_attribution_title">Termux &amp; Open Source Licenses (GPLv3)</string>
+    <string name="gplv3_attribution_body">TermVault incorporates terminal-emulator and terminal-view components from the Termux project (https://github.com/termux/termux-app), licensed under the GNU General Public License v3.0 (GPLv3). All original Termux copyright notices and GPLv3 freedoms are preserved. SSH/SFTP connectivity is powered by mwiede/jsch (BSD-3), cryptography by BouncyCastle (MIT), and encrypted local storage by SQLCipher (BSD).</string>
+</resources>

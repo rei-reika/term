@@ -1,0 +1,6 @@
+{
+  "name": "TermVault",
+  "description": "Termius-inspired SSH, SFTP, Telnet, Port Forwarding, Snippets & Local Terminal client with encrypted Android Keystore + SQLCipher vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

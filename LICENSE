@@ -1,0 +1,22 @@
+TermVault — Encrypted SSH, SFTP, Telnet & Local Terminal Client for Android
+Licensed under the GNU General Public License v3.0 (GPLv3)
+
+This project incorporates terminal emulation and terminal view components
+(`terminal-emulator` and `terminal-view`) from the Termux project:
+  https://github.com/termux/termux-app
+  Copyright (C) Termux Contributors — Licensed under GNU GPLv3.
+
+In full compliance with GPLv3:
+- Original Termux license terms and attribution are preserved.
+- Package/applicationId (`com.aistudio.termvault.kxmpzq`), app name (`TermVault`),
+  and launcher icon have been changed so this application does not conflict with
+  the official Termux application.
+
+Additional third-party libraries:
+- mwiede/jsch (BSD-3-Clause)
+- Bouncy Castle Crypto APIs (MIT)
+- SQLCipher for Android (BSD)
+- AndroidX / Jetpack Compose / Room / Biometric (Apache-2.0)
+
+Full text of the GNU General Public License v3.0 is available at:
+https://www.gnu.org/licenses/gpl-3.0.txt
